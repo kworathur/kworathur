@@ -1,6 +1,6 @@
-# Open Source Contributions
+# Open Source Work
 
-* https://github.com/trustgraph-ai/trustgraph/pull/1031
+* trustgraph-ai: [Configurable fetch timeouts for RAG service in trustgraph](https://github.com/trustgraph-ai/trustgraph/pull/1031)
 
 
 ## Get in touch
